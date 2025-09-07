@@ -1,7 +1,16 @@
+import { BrowserRouter, Route, Routes } from "react-router-dom"
+import GuestHome from "./pages/Home/GuestHome"
+import GuestNavbar from "./components/Navbar/GuestNavbar"
 
 const App = () => {
   return (
-    <div>App</div>
+    <BrowserRouter>
+    <GuestNavbar />
+    <Routes>
+      <Route path="/" element = {<GuestHome />} />
+    </Routes>
+      
+    </BrowserRouter>
   )
 }
 
